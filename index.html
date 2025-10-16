@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#6a11cb">
+    <title>Profil Pengguna Acak dengan Latar Belakang Epik</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Profil Pengguna Acak</h1>
+        <p> Coba refresh untuk pengalaman baru dan temukan profil yang anda cari</p>
+    </header>
+
+    <main>
+        <div id="user-card" class="card">
+            <div id="loading-spinner" class="spinner">
+                <i class="fas fa-spinner fa-spin"></i>
+                <p>Memuat data pengguna...</p>
+            </div>
+            <img id="user-photo" src="" alt="Foto Profil Pengguna yang Mengagumkan" class="photo">
+            <div class="user-info">
+                <h2 id="user-name">Memuat...</h2>
+                <p><strong>Gender:</strong> <span id="user-gender">Memuat...</span></p>
+                <p><strong>Usia:</strong> <span id="user-age">Memuat...</span> tahun</p>
+                <p><strong>Lokasi:</strong> <span id="user-location">Memuat...</span></p>
+                <p><strong>Email:</strong> <span id="user-email">Memuat...</span></p>
+                <p><strong>Telepon:</strong> <span id="user-phone">Memuat...</span></p>
+            </div>
+        </div>
+        <button id="refresh-button">Refresh Sekarang <i class="fas fa-sync-alt"></i></button>
+        <div id="confetti" class="confetti-container"></div>
+        <div id="share-button" class="share-button">Bagikan Profil <i class="fas fa-share-alt"></i></div>
+    </main>
+    <div id="particles-js"></div>
+    <!-- Container untuk partikel latar belakang -->
+
+    <script src="script.js"></script>
+</body>
+
+</html>
